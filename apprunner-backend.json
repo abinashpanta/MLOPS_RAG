@@ -1,0 +1,16 @@
+{
+  "SourceConfiguration": {
+    "ImageRepository": {
+      "ImageIdentifier": "public.ecr.aws/your-repo/rag-backend:latest",
+      "ImageRepositoryType": "ECR_PUBLIC",
+      "ImageConfiguration": {
+        "Port": "8000",
+        "RuntimeEnvironmentVariables": {
+          "QDRANT_HOST": "your-ec2-ip",
+          "QDRANT_PORT": "6333"
+        }
+      }
+    },
+    "AutoDeploymentsEnabled": true
+  }
+}

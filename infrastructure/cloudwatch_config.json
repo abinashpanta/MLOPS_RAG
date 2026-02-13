@@ -1,0 +1,41 @@
+{
+  "logs": {
+    "logs_collected": {
+      "files": {
+        "collect_list": [
+          {
+            "file_path": "/var/log/rag-backend.log",
+            "log_group_name": "/aws/rag/backend",
+            "log_stream_name": "{instance_id}"
+          },
+          {
+            "file_path": "/var/log/rag-frontend.log",
+            "log_group_name": "/aws/rag/frontend",
+            "log_stream_name": "{instance_id}"
+          }
+        ]
+      }
+    }
+  },
+  "metrics": {
+    "namespace": "RAG/Application",
+    "metrics_collected": {
+      "cpu": {
+        "measurement": [
+          {"name": "cpu_usage_idle", "rename": "CPU_IDLE", "unit": "Percent"}
+        ],
+        "totalcpu": false
+      },
+      "disk": {
+        "measurement": [
+          {"name": "used_percent", "rename": "DISK_USED", "unit": "Percent"}
+        ]
+      },
+      "mem": {
+        "measurement": [
+          {"name": "mem_used_percent", "rename": "MEM_USED", "unit": "Percent"}
+        ]
+      }
+    }
+  }
+}
